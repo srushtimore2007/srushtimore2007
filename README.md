@@ -2,7 +2,7 @@
 Web Developer and Manual Tester
 -------------------------
 
-🎓 **Education:** Currently pursuing a Diploma in Information Technology at Government Polytechnic, Mumbai.
+🎓 **Education:** Currently pursuing a BTech in Information Technology at KJ Somaiya Institute of Technology.
 
 🚀 **Focus:** Passionate about **Full-Stack Development** and **Software Quality Assurance**. I love turning complex ideas into impactful, bug-free projects.
 
@@ -10,7 +10,7 @@ Web Developer and Manual Tester
 
 * **Frontend:** React.js, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3
 * **Backend:** Node.js, Express.js
-* **Database:** MongoDB, MySQL
+* **Database:** MongoDB, MySQL , PostgreSQL
 * **Quality Assurance:** Manual Testing, Writing Test Cases, Functional & Regression Testing
 * **Tools:** Git, GitHub, VS Code, Postman
 
